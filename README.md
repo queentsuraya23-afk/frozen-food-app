@@ -9,10 +9,10 @@ Aplikasi web pencatatan produk frozen food dengan PHP Native, Bootstrap 5, dan M
 - Pengelompokan produk per kategori & supplier (dengan filter)
 
 ## Instalasi
-1. Salin folder ke `htdocs`.
-2. Import `database/schema.sql` dan `database/seed.sql` (database `db_frozen_food`).
-3. Sesuaikan `config.php`.
-4. Buka `http://localhost/index.php`.
+1. Salin folder ke `htdocs` (misalnya `C:\xampp\htdocs\frozen-food-app`).
+2. Import `database/schema.sql` lalu `database/seed.sql` ke database MySQL (database `db_frozen_food`).
+3. Sesuaikan kredensial database pada file `config.php` (DB_HOST, DB_NAME, DB_USER, DB_PASS).
+4. Buka `http://localhost/frozen-food-app/index.php` pada browser.
 
 ## Struktur
 ```
